@@ -9,7 +9,7 @@
 
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 50%, #14b8a6 100%);
   min-height: 100vh;
   color: #333;
 }
@@ -45,7 +45,7 @@ body {
   gap: 8px;
   font-size: clamp(1.2rem, 3vw, 1.5rem);
   font-weight: 700;
-  color: #667eea;
+  color: #0284c7;
   min-width: fit-content;
 }
 
@@ -61,9 +61,9 @@ body {
   align-items: center;
   gap: 8px;
   padding: clamp(6px, 1.5vw, 8px) clamp(12px, 2.5vw, 16px);
-  background: rgba(102, 126, 234, 0.1);
+  background: rgba(14, 165, 233, 0.1);
   border-radius: 20px;
-  color: #667eea;
+  color: #0284c7;
   font-weight: 600;
   font-size: clamp(0.8rem, 2vw, 0.95rem);
   white-space: nowrap;
@@ -78,7 +78,7 @@ body {
   display: none;
   background: none;
   border: none;
-  color: #667eea;
+  color: #0284c7;
   font-size: 1.5rem;
   cursor: pointer;
   padding: 8px;
@@ -87,7 +87,7 @@ body {
 }
 
 .nav-toggle:hover {
-  background: rgba(102, 126, 234, 0.1);
+  background: rgba(14, 165, 233, 0.1);
 }
 
 .nav-toggle::before {
@@ -119,14 +119,14 @@ body {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 50%, #14b8a6 100%);
   color: white;
 }
 
 .btn-secondary {
-  background: rgba(102, 126, 234, 0.1);
-  color: #667eea;
-  border: 1px solid rgba(102, 126, 234, 0.3);
+  background: rgba(14, 165, 233, 0.1);
+  color: #0284c7;
+  border: 1px solid rgba(14, 165, 233, 0.3);
 }
 
 .btn:hover {
@@ -196,13 +196,13 @@ body {
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #667eea, #764ba2);
+  background: linear-gradient(90deg, #0ea5e9, #06b6d4);
 }
 
 .stat-icon {
   width: clamp(50px, 8vw, 60px);
   height: clamp(50px, 8vw, 60px);
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #0ea5e9, #06b6d4);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -329,7 +329,7 @@ body {
 }
 
 .expense-item:hover {
-  background: rgba(102, 126, 234, 0.05);
+  background: rgba(14, 165, 233, 0.05);
   border-radius: 10px;
   padding-left: 10px;
   padding-right: 10px;
@@ -350,7 +350,7 @@ body {
 .expense-icon {
   width: clamp(40px, 8vw, 45px);
   height: clamp(40px, 8vw, 45px);
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #0ea5e9, #06b6d4);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -435,7 +435,7 @@ body {
 }
 
 .quick-action-btn.primary::before {
-  background: linear-gradient(90deg, #667eea, #764ba2);
+  background: linear-gradient(90deg, #0ea5e9, #06b6d4);
 }
 
 .quick-action-btn.secondary::before {
@@ -459,7 +459,7 @@ body {
 }
 
 .primary .action-icon {
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: linear-gradient(135deg, #0ea5e9, #06b6d4);
 }
 
 .secondary .action-icon {
@@ -505,7 +505,7 @@ body {
   width: 20px;
   height: 20px;
   border: 2px solid #e5e7eb;
-  border-top: 2px solid #667eea;
+  border-top: 2px solid #0ea5e9;
   border-radius: 50%;
   animation: spin 1s linear infinite;
   margin-left: 10px;
@@ -583,8 +583,8 @@ body {
 .form-group input:focus,
 .form-group select:focus {
   outline: none;
-  border-color: #667eea;
-  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  border-color: #0284c7;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
 }
 
 /* ===========================
@@ -684,8 +684,8 @@ body {
     width: 100%;
     justify-content: center;
     padding: 12px 16px;
-    background: rgba(102, 126, 234, 0.15);
-    border: 1px solid rgba(102, 126, 234, 0.25);
+    background: rgba(14, 165, 233, 0.15);
+    border: 1px solid rgba(14, 165, 233, 0.25);
   }
 
   .nav-actions .btn {
@@ -927,7 +927,7 @@ body {
 .btn:focus,
 .quick-action-btn:focus,
 .nav-toggle:focus {
-  outline: 2px solid #667eea;
+  outline: 2px solid #0ea5e9;
   outline-offset: 2px;
 }
 

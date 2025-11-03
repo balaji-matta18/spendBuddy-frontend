@@ -13,7 +13,7 @@ body {
 /* Hero Section */
 .hero {
     min-height: 100vh;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 50%, #14b8a6 100%);
     display: flex;
     align-items: center;
     position: relative;
@@ -62,7 +62,7 @@ body {
 }
 
 .gradient-text {
-    background: linear-gradient(45deg, #4ade80, #22d3ee);
+    background: linear-gradient(45deg, #fbbf24, #f59e0b);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -88,18 +88,19 @@ body {
     display: flex;
     align-items: center;
     gap: 8px;
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.15);
     padding: 8px 12px;
     border-radius: 20px;
     backdrop-filter: blur(10px);
     font-size: clamp(0.8rem, 1.5vw, 0.9rem);
     white-space: nowrap;
+    border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .feature-icon {
     width: 18px;
     height: 18px;
-    background: #4ade80;
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -107,6 +108,7 @@ body {
     color: white;
     font-size: 10px;
     flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(251, 191, 36, 0.3);
 }
 
 /* Auth Card */
@@ -115,7 +117,7 @@ body {
     backdrop-filter: blur(20px);
     border-radius: 20px;
     padding: clamp(20px, 4vw, 40px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
     border: 1px solid rgba(255, 255, 255, 0.2);
     animation: fadeInUp 1s ease-out 0.6s both;
     width: 100%;
@@ -144,10 +146,10 @@ body {
 }
 
 .auth-tab.active {
-    background: #667eea;
+    background: linear-gradient(135deg, #0ea5e9, #06b6d4);
     color: white;
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 4px 12px rgba(14, 165, 233, 0.4);
 }
 
 .auth-form {
@@ -175,22 +177,22 @@ body {
     padding: clamp(12px, 2.5vw, 14px) 16px;
     border: 2px solid #e5e7eb;
     border-radius: 12px;
-    font-size: 16px; /* Prevents zoom on iOS */
+    font-size: 16px;
     transition: all 0.3s ease;
     background: white;
 }
 
 .form-group input:focus {
     outline: none;
-    border-color: #667eea;
-    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    border-color: #0ea5e9;
+    box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.15);
     transform: translateY(-2px);
 }
 
 .submit-btn {
     width: 100%;
     padding: clamp(14px, 3vw, 16px);
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 50%, #14b8a6 100%);
     color: white;
     border: none;
     border-radius: 12px;
@@ -200,11 +202,12 @@ body {
     transition: all 0.3s ease;
     position: relative;
     overflow: hidden;
+    box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3);
 }
 
 .submit-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+    box-shadow: 0 10px 25px rgba(14, 165, 233, 0.5);
 }
 
 .submit-btn:active {
@@ -249,13 +252,14 @@ body {
 /* Floating Elements */
 .floating-card {
     position: absolute;
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.15);
     backdrop-filter: blur(10px);
     border-radius: 16px;
     padding: clamp(15px, 3vw, 20px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
     animation: float 6s ease-in-out infinite;
     font-size: clamp(0.85rem, 2vw, 1rem);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
 .floating-card-1 {
@@ -353,11 +357,11 @@ body {
         text-align: center;
         padding: 20px 0;
     }
-    
+
     .auth-card {
         max-width: 500px;
     }
-    
+
     .features-preview {
         justify-content: center;
     }
@@ -369,7 +373,7 @@ body {
         min-height: auto;
         padding: 30px 0;
     }
-    
+
     .hero-content {
         min-height: auto;
         gap: 25px;
@@ -407,20 +411,20 @@ body {
     .floating-card {
         display: none;
     }
-    
+
     .auth-tabs {
         margin-bottom: 20px;
     }
-    
+
     .auth-tab {
         padding: 8px 16px;
         font-size: 0.9rem;
     }
-    
+
     .form-group {
         margin-bottom: 16px;
     }
-    
+
     .submit-btn {
         padding: 16px;
         font-size: 16px;
@@ -432,7 +436,7 @@ body {
     .hero {
         padding: 20px 0;
     }
-    
+
     .container {
         padding: 0 10px;
     }
@@ -446,16 +450,16 @@ body {
         margin: 0 5px;
         border-radius: 16px;
     }
-    
+
     .auth-tab {
         padding: 8px 12px;
         font-size: 0.85rem;
     }
-    
+
     .form-group input {
         padding: 12px 14px;
     }
-    
+
     .submit-btn {
         padding: 14px;
     }
@@ -466,7 +470,7 @@ body {
     .hero-text h1 {
         font-size: 1.6rem;
     }
-    
+
     .auth-card {
         padding: 15px 12px;
     }
@@ -478,36 +482,50 @@ body {
         min-height: auto;
         padding: 10px 0;
     }
-    
+
     .hero-content {
         grid-template-columns: 1fr 1fr;
         gap: 20px;
         align-items: center;
         min-height: auto;
     }
-    
+
     .hero-text {
         text-align: left;
     }
-    
+
     .hero-text h1 {
         font-size: 1.8rem;
         margin-bottom: 0.5rem;
     }
-    
+
     .hero-text p {
         font-size: 0.9rem;
         margin-bottom: 1rem;
     }
-    
+
     .features-preview {
         flex-direction: row;
         gap: 8px;
         margin-bottom: 1rem;
     }
-    
+
     .auth-card {
         padding: 20px;
+    }
+}
+
+/* Improved Touch Targets for Mobile */
+@media (hover: none) and (pointer: coarse) {
+    .auth-tab,
+    .submit-btn,
+    .form-group input {
+        min-height: 44px;
+    }
+
+    .feature-item {
+        min-height: 40px;
+        padding: 10px 14px;
     }
 }
 
@@ -533,12 +551,12 @@ body {
         border: 2px solid #333;
         background: white;
     }
-    
+
     .submit-btn {
         background: #000;
         border: 2px solid #000;
     }
-    
+
     .auth-tab.active {
         background: #000;
         color: white;
